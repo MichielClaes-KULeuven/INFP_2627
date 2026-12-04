@@ -116,9 +116,9 @@ def dubbele_for_oef4_raster(canvas: MyPillow):
 # zet hieronder de gewenste oproep uit commentaart
 if __name__ == "__main__":
     # for-lussen
-    start_my_arcade(for_oef1_laadbalk, breedte=800, hoogte=500, titel="laadbalk")
+    #start_my_arcade(for_oef1_laadbalk, breedte=800, hoogte=500, titel="laadbalk")
     #start_my_arcade(for_oef2_trap, breedte=800, hoogte=500, titel="trap")
-    #start_my_arcade(for_oef3_hoogtestaven, breedte=800, hoogte=500, titel="hoogtestaven")
+    start_my_arcade(for_oef3_hoogtestaven, breedte=800, hoogte=500, titel="hoogtestaven")
     #start_my_arcade(for_oef4_groeiende_cirkels, breedte=800, hoogte=500, titel="groeiende cirkels")
     #start_my_arcade(for_oef5_wifi_logo, breedte=800, hoogte=500, titel="wifi logo")
 
