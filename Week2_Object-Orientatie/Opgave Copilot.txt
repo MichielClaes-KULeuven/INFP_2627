@@ -1,3 +1,5 @@
+Maak de nodige klassen voor een klein taxibedrijf. 
+
 Dit is een bedrijf met één auto, maar er kunnen wel verschillende chauffeurs zijn voor die auto zodat je de auto 24u op 24u in dienst kan houden.  
 
 Op een gegeven moment krijgt het bedrijf de vraag om een taxi te sturen naar een passagier die op een bepaald adres staat. De baas van het taxibedrijf duidt een chauffeur aan die met de taxi mag rijden. De taxi rijdt  naar dat opgegeven adres en pikt daar de passagier op. 
