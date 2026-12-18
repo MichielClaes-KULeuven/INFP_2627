@@ -2,13 +2,14 @@ from pyglet.event import EVENT_HANDLE_STATE
 
 from tellermodel import TellerModel
 from tellerview import TellerView
+from superview import SuperView
 import arcade
 
 class GameController(arcade.Window):
     my_model: TellerModel
-    my_view: TellerView
+    my_view: SuperView
 
-    def __init__(self, model: TellerModel, view: TellerView):
+    def __init__(self, model: TellerModel, view: SuperView):
         super().__init__(400, 450, "MVC Cirkel", resizable=True, pixel_perfect=True)
         arcade.set_background_color(arcade.color.YELLOW)
         self.my_model = model
@@ -30,6 +31,6 @@ class GameController(arcade.Window):
 
 if __name__ == "__main__":
     model = TellerModel()
-    view = TellerView(model)
+    view = SuperView(model)
     controller = GameController(model, view)
     arcade.run()
